@@ -105,11 +105,12 @@
       card.href = t.href || `invite.html?template=${encodeURIComponent(t.id)}`;
       card.setAttribute("aria-label", `Open ${t.name} wedding invitation template`);
 
+      const prefix = t.assetPrefix || "";
       const watercolorMarkup = t.useWatercolorAssets
         ? `
-          <img src="assets/paper-bg.jpg" alt="" class="tpl-poster-bg-img" aria-hidden="true" />
-          <img src="assets/floral-spray.jpg" alt="" class="tpl-poster-decor-tl" aria-hidden="true" />
-          <img src="assets/church-sanctuary.jpg" alt="" class="tpl-poster-decor-br" aria-hidden="true" />
+          <img src="${prefix}assets/paper-bg.jpg" alt="" class="tpl-poster-bg-img" aria-hidden="true" />
+          <img src="${prefix}assets/floral-spray.jpg" alt="" class="tpl-poster-decor-tl" aria-hidden="true" />
+          <img src="${prefix}assets/church-sanctuary.jpg" alt="" class="tpl-poster-decor-br" aria-hidden="true" />
         `
         : "";
 

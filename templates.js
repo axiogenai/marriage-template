@@ -6,7 +6,8 @@
 window.INVITE_TEMPLATES = [
   {
     id: "sanctuary-purple",
-    href: "invite.html?template=sanctuary-purple",
+    href: "sanctuary-purple/index.html",
+    assetPrefix: "sanctuary-purple/",
     name: "Sanctuary Purple",
     category: "Botanical",
     tag: "Template 01",
@@ -30,7 +31,7 @@ window.INVITE_TEMPLATES = [
   },
   {
     id: "crimson-mandap",
-    href: "crimson-mandap.html",
+    href: "crimson-mandap/index.html",
     name: "Crimson Mandap",
     category: "Royal Indian",
     tag: "Template 02",

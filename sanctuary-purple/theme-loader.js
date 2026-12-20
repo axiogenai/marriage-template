@@ -147,30 +147,6 @@
     const brandSpan = document.querySelector("#replay-cover-btn span:last-child");
     if (brandSpan) brandSpan.textContent = tpl.name.toLowerCase();
 
-    // Populate studio switcher select
-    const sel = document.getElementById("studio-template-select");
-    if (sel) {
-      sel.innerHTML = "";
-      templates.forEach((item) => {
-        const opt = document.createElement("option");
-        opt.value = item.href || `invite.html?template=${encodeURIComponent(item.id)}`;
-        opt.textContent = item.name;
-        if (item.id === tpl.id) opt.selected = true;
-        sel.appendChild(opt);
-      });
-      sel.addEventListener("change", () => {
-        window.location.href = sel.value;
-      });
-    }
-
-    // Mobile frame toggle
-    const frameToggle = document.getElementById("studio-frame-toggle");
-    frameToggle?.addEventListener("click", () => {
-      const active = document.body.classList.toggle("preview-mobile");
-      frameToggle.classList.toggle("is-active", active);
-      frameToggle.setAttribute("aria-pressed", String(active));
-      frameToggle.textContent = active ? "Full View" : "Mobile View";
-    });
   };
 
   if (document.readyState === "loading") {
