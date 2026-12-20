@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Aarav &amp; Meera — Crimson Mandap | Royal Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="crimson-mandap.css" />
+</head>
+<body>
+  <!-- Studio Back Bar -->
+  <nav class="cm-studio-bar" aria-label="Template navigation">
+    <a href="index.html" class="cm-back-link">&larr; All Templates</a>
+    <span class="cm-bar-title">02 &middot; CRIMSON MANDAP</span>
+  </nav>
+
+  <!-- Dual Velvet Curtain Opening Gate (Unique to Crimson Mandap) -->
+  <section id="cm-curtain" class="cm-curtain" aria-label="Royal Curtain Cover">
+    <div class="cm-panel cm-panel-left"></div>
+    <div class="cm-panel cm-panel-right"></div>
+    <div class="cm-gate-center">
+      <div class="cm-seal-emblem" aria-hidden="true">
+        <svg viewBox="0 0 80 80" fill="none">
+          <circle cx="40" cy="40" r="36" stroke="#d4a24c" stroke-width="1.2"/>
+          <circle cx="40" cy="40" r="30" stroke="#d4a24c" stroke-width="0.6" stroke-dasharray="2 3"/>
+          <text x="40" y="47" text-anchor="middle" fill="#f7e8d0" font-family="Cinzel, serif" font-size="22" letter-spacing="2">A&amp;M</text>
+        </svg>
+      </div>
+      <p class="cm-gate-eyebrow">SHUBH VIVAH</p>
+      <h1 class="cm-gate-names">Aarav <span>&amp;</span> Meera</h1>
+      <p class="cm-gate-date">December 04, 2027 &middot; City Palace, Jaipur</p>
+      <button type="button" id="cm-open-btn" class="cm-open-btn">Enter Celebration</button>
+    </div>
+  </section>
+
+  <!-- Main Royal Invitation (Full-width Dark Crimson Editorial Layout) -->
+  <main id="cm-main" class="cm-main">
+    <!-- 1. Full-Bleed Royal Arch Hero -->
+    <header class="cm-hero">
+      <div class="cm-hero-arch">
+        <svg class="cm-arch-bg" viewBox="0 0 600 720" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <path d="M40 700V240C40 130 180 112 300 32C420 112 560 130 560 240V700H40Z" stroke="#d4a24c" stroke-width="1.6" stroke-opacity="0.65"/>
+          <path d="M58 686V248C58 148 188 130 300 56C412 130 542 148 542 248V686H58Z" stroke="#d4a24c" stroke-width="0.7" stroke-opacity="0.38"/>
+        </svg>
+        <div class="cm-hero-inner">
+          <p class="cm-kicker">WITH THE BLESSINGS OF BOTH FAMILIES</p>
+          <p class="cm-script-lead">The Royal Wedding of</p>
+          <h1 class="cm-title">Aarav Rathore</h1>
+          <span class="cm-amp">&amp;</span>
+          <h1 class="cm-title">Meera Kapoor</h1>
+          <div class="cm-gold-rule" aria-hidden="true"></div>
+          <p class="cm-hero-meta">SATURDAY &middot; 04 DECEMBER 2027 &middot; JAIPUR</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Countdown Tiles (4 Separate Boxes) -->
+    <section class="cm-section cm-countdown-sec" aria-label="Countdown to the wedding">
+      <p class="cm-eyebrow">COUNTING DOWN TO FOREVER</p>
+      <div class="cm-cd-grid">
+        <div class="cm-cd-box"><span id="cm-days">00</span><small>Days</small></div>
+        <div class="cm-cd-box"><span id="cm-hours">00</span><small>Hours</small></div>
+        <div class="cm-cd-box"><span id="cm-mins">00</span><small>Minutes</small></div>
+        <div class="cm-cd-box"><span id="cm-secs">00</span><small>Seconds</small></div>
+      </div>
+    </section>
+
+    <!-- 3. Royal Families Split Panel -->
+    <section class="cm-section" aria-labelledby="cm-fam-h">
+      <p class="cm-eyebrow">HOSTING FAMILIES</p>
+      <h2 id="cm-fam-h" class="cm-heading">Two Houses, One Celebration</h2>
+      <div class="cm-family-grid">
+        <article class="cm-family-card">
+          <p class="cm-role">GROOM'S FAMILY</p>
+          <h3>Mr. Rajesh &amp; Mrs. Kavita Rathore</h3>
+          <p class="cm-addr">Civil Lines, Jaipur, Rajasthan</p>
+        </article>
+        <article class="cm-family-card">
+          <p class="cm-role">BRIDE'S FAMILY</p>
+          <h3>Mr. Mahesh &amp; Mrs. Poonam Kapoor</h3>
+          <p class="cm-addr">Malviya Nagar, Jaipur, Rajasthan</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Multi-Day Wedding Itinerary (Interactive Day Tabs) -->
+    <section class="cm-section" aria-labelledby="cm-itin-h">
+      <p class="cm-eyebrow">THREE DAYS OF FESTIVITIES</p>
+      <h2 id="cm-itin-h" class="cm-heading">Royal Itinerary</h2>
+      <div class="cm-tabs" role="tablist" aria-label="Wedding days">
+        <button type="button" class="cm-tab is-active" data-day="day1" role="tab" aria-selected="true">Day 01 &middot; Dec 02</button>
+        <button type="button" class="cm-tab" data-day="day2" role="tab" aria-selected="false">Day 02 &middot; Dec 03</button>
+        <button type="button" class="cm-tab" data-day="day3" role="tab" aria-selected="false">Day 03 &middot; Dec 04</button>
+      </div>
+      <div id="cm-events-grid" class="cm-events-grid"></div>
+    </section>
+
+    <!-- 5. Asymmetric Editorial Photo Story Grid -->
+    <section class="cm-section" aria-labelledby="cm-gal-h">
+      <p class="cm-eyebrow">CAPTURED MOMENTS</p>
+      <h2 id="cm-gal-h" class="cm-heading">Our Portrait Journal</h2>
+      <div class="cm-bento-grid">
+        <figure class="cm-bento-item span-2">
+          <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1000&q=80" alt="Royal wedding portrait" loading="lazy" />
+        </figure>
+        <figure class="cm-bento-item">
+          <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=700&q=80" alt="Rings and henna" loading="lazy" />
+        </figure>
+        <figure class="cm-bento-item">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Evening celebration" loading="lazy" />
+        </figure>
+        <figure class="cm-bento-item">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=80" alt="Couple portrait" loading="lazy" />
+        </figure>
+        <figure class="cm-bento-item">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=700&q=80" alt="Candlelight banquet" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. Venue Split Panel + Dress Code -->
+    <section class="cm-section" aria-labelledby="cm-ven-h">
+      <p class="cm-eyebrow">THE DESTINATION</p>
+      <h2 id="cm-ven-h" class="cm-heading">City Palace, Jaipur</h2>
+      <div class="cm-venue-split">
+        <div class="cm-venue-info">
+          <p class="cm-venue-desc">
+            Join us beneath the carved sandstone arches and courtyard lanterns of Jaipur's iconic
+            City Palace for three unforgettable evenings of tradition, music, and warmth.
+          </p>
+          <p class="cm-role">ROYAL ATTIRE PALETTE</p>
+          <div class="cm-swatches">
+            <span><i style="background:#5c0d13"></i>Sindoor</span>
+            <span><i style="background:#d4a24c"></i>Temple Gold</span>
+            <span><i style="background:#f5e6cc"></i>Raw Ivory</span>
+          </div>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=City+Palace+Jaipur" target="_blank" rel="noopener noreferrer" class="cm-dir-btn">
+            Open Directions &rarr;
+          </a>
+        </div>
+        <div class="cm-map-wrap">
+          <iframe
+            title="City Palace Jaipur Map"
+            src="https://maps.google.com/maps?q=City%20Palace%20Jaipur&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Inline Royal RSVP Card -->
+    <section class="cm-section cm-rsvp-sec" aria-labelledby="cm-rsvp-h">
+      <div class="cm-rsvp-card">
+        <p class="cm-eyebrow">KINDLY RESPOND</p>
+        <h2 id="cm-rsvp-h" class="cm-heading">Reserve Your Presence</h2>
+        <form id="cm-rsvp-form" class="cm-rsvp-form" novalidate>
+          <div class="cm-form-row">
+            <input type="text" id="cm-rsvp-name" placeholder="Full Name*" required />
+            <input type="number" id="cm-rsvp-guests" min="1" max="10" value="2" aria-label="Number of guests" />
+          </div>
+          <select id="cm-rsvp-status" aria-label="Attendance status">
+            <option value="attending">Joyfully Accepting — All Events</option>
+            <option value="ceremony">Accepting — Wedding &amp; Reception Only</option>
+            <option value="declining">Regretfully Unable to Attend</option>
+          </select>
+          <textarea id="cm-rsvp-msg" rows="3" placeholder="Share a blessing or note for Aarav & Meera (optional)"></textarea>
+          <button type="submit" class="cm-submit-btn">Confirm Royal RSVP</button>
+          <p id="cm-rsvp-feedback" class="cm-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="cm-footer">
+      <p class="cm-script-lead">Aarav &amp; Meera</p>
+      <p class="cm-footer-sub">04 DECEMBER 2027 &middot; JAIPUR &middot; <a href="index.html">Explore All Templates</a></p>
+    </footer>
+  </main>
+
+  <script src="crimson-mandap.js"></script>
+</body>
+</html>

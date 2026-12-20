@@ -153,13 +153,13 @@
       sel.innerHTML = "";
       templates.forEach((item) => {
         const opt = document.createElement("option");
-        opt.value = item.id;
+        opt.value = item.href || `invite.html?template=${encodeURIComponent(item.id)}`;
         opt.textContent = item.name;
         if (item.id === tpl.id) opt.selected = true;
         sel.appendChild(opt);
       });
       sel.addEventListener("change", () => {
-        window.location.href = `invite.html?template=${encodeURIComponent(sel.value)}`;
+        window.location.href = sel.value;
       });
     }
 

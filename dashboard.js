@@ -102,7 +102,7 @@
     list.forEach((t) => {
       const card = document.createElement("a");
       card.className = "tpl-card";
-      card.href = `invite.html?template=${encodeURIComponent(t.id)}`;
+      card.href = t.href || `invite.html?template=${encodeURIComponent(t.id)}`;
       card.setAttribute("aria-label", `Open ${t.name} wedding invitation template`);
 
       const watercolorMarkup = t.useWatercolorAssets
