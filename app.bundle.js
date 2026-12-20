@@ -1334,6 +1334,9 @@ function initModalClosers() {
    BOOTSTRAP
    ============================================================ */
 document.addEventListener("DOMContentLoaded", () => {
+  if (window.SP_ACTIVE_TEMPLATE && window.SP_ACTIVE_TEMPLATE.wedding) {
+    Object.assign(WEDDING_DATA, window.SP_ACTIVE_TEMPLATE.wedding);
+  }
   hydrateSvgs();
   initCoverParticles();
   const music = new AmbientMusicPlayer(document.getElementById("music-toggle-btn"));

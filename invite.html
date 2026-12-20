@@ -1,0 +1,693 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ankit &amp; Ananya â€” Wedding Invitation</title>
+  <meta name="description" content="You are cordially invited to celebrate the wedding ceremony and reception of Ankit Sharma and Ananya Singh on November 11, 2027 at Trident Udaipur." />
+
+  <!-- Google Fonts matching Sanctuary Purple typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Beau+Rivage&family=Carattere&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500&family=Viaoda+Libre&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Luxury Studio Preview Bar */
+    .studio-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 160;
+      height: 46px;
+      padding: 0 12px;
+      padding-top: env(safe-area-inset-top);
+      background: rgba(18, 18, 21, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      color: #ededef;
+      font-family: "Inter", system-ui, sans-serif;
+    }
+    .sb-left, .sb-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .sb-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #ededef;
+      font-size: 11px;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: border-color 150ms ease, background 150ms ease;
+    }
+    .sb-back:hover {
+      border-color: #c5a059;
+      background: rgba(197, 160, 89, 0.12);
+    }
+    .sb-select {
+      height: 30px;
+      max-width: 170px;
+      padding: 0 8px;
+      border-radius: 7px;
+      background: #0a0a0c;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #c5a059;
+      font-size: 11px;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      outline: none;
+      cursor: pointer;
+    }
+    .sb-toggle {
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #a1a1aa;
+      font-size: 10px;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .sb-toggle.is-active {
+      border-color: #c5a059;
+      color: #c5a059;
+      background: rgba(197, 160, 89, 0.1);
+    }
+    .cover-gate {
+      top: 46px !important;
+      min-height: calc(100dvh - 46px) !important;
+    }
+    .invitation-shell {
+      padding-top: 46px;
+    }
+    body.preview-mobile .invitation-sheet {
+      max-width: 410px !important;
+      margin: 18px auto !important;
+      border-radius: 26px !important;
+      border: 6px solid #1a1a1e !important;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35) !important;
+    }
+    @media (max-width: 520px) {
+      .sb-toggle { display: none; }
+      .sb-select { max-width: 135px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Studio Switcher Bar -->
+  <nav class="studio-bar" aria-label="Template switcher">
+    <div class="sb-left">
+      <a href="index.html" class="sb-back">&larr; Templates</a>
+      <select id="studio-template-select" class="sb-select" aria-label="Switch template"></select>
+    </div>
+    <div class="sb-right">
+      <button type="button" id="studio-frame-toggle" class="sb-toggle" aria-pressed="false">Mobile View</button>
+    </div>
+  </nav>
+  <!-- ========================================================
+       COVER GATE / OPENING SCREEN
+       ======================================================== -->
+  <section id="cover-gate" class="cover-gate" aria-label="Invitation Cover">
+    <div id="cover-particles" class="cover-particles" aria-hidden="true"></div>
+
+    <div id="cover-card-wrap" class="cover-card-wrap">
+      <!-- Overlapping plum wax-seal heart emblem -->
+      <div class="cover-seal" aria-hidden="true">
+        <span class="cover-seal-ring"></span>
+        <span class="cover-seal-heart" data-svg="heartWhite"></span>
+      </div>
+
+      <article class="cover-card">
+        <img src="assets/floral-spray.jpg" alt="" class="cover-decor-floral" aria-hidden="true" />
+        <img src="assets/church-sanctuary.jpg" alt="" class="cover-decor-church" aria-hidden="true" />
+
+        <div class="cover-content">
+          <h1 class="cover-names">
+            <span class="cover-name-main">Ankit</span>
+            <span class="cover-amp">&amp;</span>
+            <span class="cover-name-main">Ananya</span>
+          </h1>
+
+          <div class="cover-divider" aria-hidden="true">
+            <span class="cover-divider-line left"></span>
+            <span class="cover-divider-glyph">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+              </svg>
+            </span>
+            <span class="cover-divider-line right"></span>
+          </div>
+
+          <p class="cover-date">November 11, 2027</p>
+          <p class="cover-subtitle">Cordially Invites</p>
+
+          <button id="open-invite-btn" type="button" class="open-btn">
+            <span class="open-btn-label">Open</span>
+            <span class="open-btn-shine" aria-hidden="true"></span>
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       MAIN INVITATION SHEET
+       ======================================================== -->
+  <main id="invitation-shell" class="invitation-shell" hidden>
+    <div class="invitation-sheet">
+      <div class="invitation-inner">
+
+        <!-- SECTION 0: HERO / SAVE THE DATE -->
+        <header class="section hero-section reveal">
+          <img src="assets/floral-spray.jpg" alt="" class="decor hero-floral-tl float-slow" aria-hidden="true" />
+          <img src="assets/floral-spray.jpg" alt="" class="decor hero-floral-ml float-med" aria-hidden="true" />
+          <img src="assets/floral-spray.jpg" alt="" class="decor hero-floral-bl float-slow-rev" aria-hidden="true" />
+          <img src="assets/floral-spray.jpg" alt="" class="decor hero-floral-tr float-med" aria-hidden="true" />
+          <img src="assets/church-sanctuary.jpg" alt="" class="decor hero-church-br" aria-hidden="true" />
+
+          <div class="hero-arch-wrap">
+            <div class="hero-arch-svg" data-svg="archFrame" aria-hidden="true"></div>
+            <div class="hero-content">
+              <div class="hero-cross" data-svg="crossEmblem" aria-hidden="true"></div>
+              <p class="hero-subtitle">SAVE THE DATE</p>
+              <div class="hero-flourish" data-svg="goldFlourish" aria-hidden="true"></div>
+
+              <h1 class="hero-names">
+                <span class="hero-name">Ankit</span>
+                <span class="hero-amp">&amp;</span>
+                <span class="hero-name">Ananya</span>
+              </h1>
+
+              <div class="hero-flourish bottom" data-svg="goldFlourishBottom" aria-hidden="true"></div>
+            </div>
+          </div>
+        </header>
+
+        <!-- SECTION 1: CEREMONY INFO -->
+        <section class="section ceremony-section reveal" aria-labelledby="heading-ceremony">
+          <img src="assets/floral-spray.jpg" alt="" class="decor card-sprig ceremony-sprig-left float-slow" aria-hidden="true" />
+          <img src="assets/floral-spray.jpg" alt="" class="decor card-sprig ceremony-sprig-right float-med" aria-hidden="true" />
+
+          <div class="gold-card ceremony-card">
+            <h2 id="heading-ceremony" class="section-heading">CEREMONY INFO</h2>
+
+            <div class="parents-grid">
+              <div class="parent-col">
+                <p class="parent-honorific">Mr. &amp; Mrs.</p>
+                <p class="parent-name">Dinesh Sharma</p>
+                <p class="parent-name">Savita Sharma</p>
+                <p class="parent-address">Village Badi, Badgaon Tehsil, Udaipur District, Rajasthan</p>
+              </div>
+
+              <span class="parents-divider" aria-hidden="true"></span>
+
+              <div class="parent-col">
+                <p class="parent-honorific">Mr. &amp; Mrs.</p>
+                <p class="parent-name">Sunil Singh</p>
+                <p class="parent-name">Sunita Singh</p>
+                <p class="parent-address">48 Lake Palace Road, Ambamata, Udaipur, Rajasthan</p>
+              </div>
+            </div>
+
+            <div class="announcement">
+              <p>WE JOYFULLY ANNOUNCE</p>
+              <p>THE WEDDING OF OUR CHILDREN</p>
+            </div>
+
+            <div class="couple-full">
+              <p class="couple-full-name">Ankit Sharma</p>
+              <p class="couple-full-amp">&amp;</p>
+              <p class="couple-full-name">Ananya Singh</p>
+            </div>
+
+            <div class="ceremony-details">
+              <p class="ceremony-label">Wedding Ceremony</p>
+              <p class="ceremony-venue">Trident Udaipur</p>
+              <p class="ceremony-time-row">
+                <span>AT 18:30</span>
+                <span class="dot-sep" aria-hidden="true"></span>
+                <span>THURSDAY</span>
+              </p>
+            </div>
+
+            <div class="date-block" aria-label="11 November 2027">
+              <span class="date-day">11</span>
+              <span class="date-vline" aria-hidden="true"></span>
+              <div class="date-my">
+                <span class="date-month">NOVEMBER</span>
+                <span class="date-year">2027</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2: PHOTO GALLERY (3D COVERFLOW CAROUSEL) -->
+        <section class="section gallery-section reveal" aria-labelledby="heading-gallery">
+          <h2 id="heading-gallery" class="section-heading">PHOTO GALLERY</h2>
+
+          <div class="coverflow-shell" id="coverflow-shell">
+            <button
+              type="button"
+              class="cf-arrow cf-prev"
+              id="cf-prev"
+              aria-label="Previous photo"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+
+            <div class="coverflow-viewport" id="coverflow-viewport" role="region" aria-roledescription="carousel" aria-label="Wedding photo gallery">
+              <div class="coverflow-track" id="coverflow-track"></div>
+            </div>
+
+            <button
+              type="button"
+              class="cf-arrow cf-next"
+              id="cf-next"
+              aria-label="Next photo"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+
+          <p class="cf-counter" id="cf-counter" aria-live="polite">1 / 16</p>
+        </section>
+
+        <!-- SECTION 3: RECEPTION INFO, COUNTDOWN & MINI CALENDAR -->
+        <section class="section reception-section reveal" aria-labelledby="heading-reception">
+          <img src="assets/floral-spray.jpg" alt="" class="decor card-sprig reception-sprig-left float-med" aria-hidden="true" />
+          <img src="assets/floral-spray.jpg" alt="" class="decor card-sprig reception-sprig-right float-slow-rev" aria-hidden="true" />
+
+          <div class="gold-card reception-card">
+            <h2 id="heading-reception" class="section-heading">RECEPTION INFO</h2>
+            <p class="reception-sub">THE RECEPTION WILL TAKE PLACE AT:</p>
+
+            <p class="ceremony-time-row reception-time">
+              <span>18:30</span>
+              <span class="dot-sep" aria-hidden="true"></span>
+              <span>THURSDAY</span>
+            </p>
+
+            <div class="date-block" aria-label="11 November 2027">
+              <span class="date-day">11</span>
+              <span class="date-vline" aria-hidden="true"></span>
+              <div class="date-my">
+                <span class="date-month">NOVEMBER</span>
+                <span class="date-year">2027</span>
+              </div>
+            </div>
+
+            <div class="countdown-block">
+              <p class="countdown-label">COUNTDOWN</p>
+              <p class="countdown-timer" id="countdown-timer" aria-live="off">
+                <span id="cd-days">0</span> days
+                <span id="cd-hours">0</span> hours
+                <span id="cd-mins">0</span> min
+                <span id="cd-secs">0</span> sec
+              </p>
+            </div>
+
+            <div class="highlights-row">
+              <div class="highlight-item">
+                <span class="highlight-label">WELCOME</span>
+                <span class="highlight-time">19:00</span>
+              </div>
+              <span class="highlight-divider" aria-hidden="true"></span>
+              <div class="highlight-item">
+                <span class="highlight-label">RECEPTION</span>
+                <span class="highlight-time">20:00</span>
+              </div>
+            </div>
+
+            <div class="mini-calendar" aria-label="November 2027 calendar">
+              <p class="cal-title">November 2027</p>
+              <div class="cal-weekdays" aria-hidden="true">
+                <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+              </div>
+              <div class="cal-divider" aria-hidden="true"></div>
+              <div class="cal-grid" id="cal-grid"></div>
+            </div>
+
+            <div class="cal-actions">
+              <a
+                href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ankit+Sharma+%26+Ananya+Singh%27s+Wedding&dates=20271111T130000Z/20271111T150000Z&details=Wedding+Ceremony+and+Reception+at+Trident+Udaipur&location=Trident+Udaipur%2C+Udaipur"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="add-calendar-link"
+                id="add-calendar-link"
+              >Add to Calendar</a>
+              <button type="button" class="ics-download-link" id="download-ics-btn">Download .ics</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 4: RSVP TRIGGER BUTTON -->
+        <section class="section rsvp-trigger-section reveal" aria-label="RSVP">
+          <button type="button" class="plum-pill-btn" id="open-rsvp-btn">
+            CONFIRM ATTENDANCE
+          </button>
+          <p class="rsvp-saved-note" id="rsvp-saved-note" hidden></p>
+        </section>
+
+        <!-- SECTION 5: WEDDING RECEPTION VENUE & MAP -->
+        <section class="section venue-section reveal" aria-labelledby="heading-venue">
+          <h2 id="heading-venue" class="section-heading">WEDDING RECEPTION VENUE</h2>
+          <p class="venue-name">Trident Udaipur</p>
+          <p class="venue-city">Udaipur</p>
+
+          <div class="map-frame">
+            <iframe
+              title="Trident Udaipur Location Map"
+              src="https://maps.google.com/maps?q=Trident%20Udaipur%2C%20Udaipur&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Trident%20Udaipur%2C%20Udaipur"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="directions-btn"
+          >
+            <span class="directions-icon" data-svg="directionsIcon" aria-hidden="true"></span>
+            <span>Get directions</span>
+          </a>
+        </section>
+
+        <!-- SECTION 6: DRESS CODE -->
+        <section class="section dresscode-section reveal" aria-labelledby="heading-dresscode">
+          <h2 id="heading-dresscode" class="section-heading">DRESS CODE</h2>
+          <p class="dresscode-sub">Party Attire</p>
+          <div class="swatches-row" role="list" aria-label="Dress code color palette">
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle" style="background-color: #651212;" title="Deep Burgundy (#651212)"></span>
+              <span class="swatch-label">Burgundy</span>
+            </div>
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle" style="background-color: #8d3a3a;" title="Terracotta Rosewood (#8d3a3a)"></span>
+              <span class="swatch-label">Rosewood</span>
+            </div>
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle swatch-bordered" style="background-color: #ffb2b2;" title="Blush Pink (#ffb2b2)"></span>
+              <span class="swatch-label">Blush</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 7: WEDDING DAY SCHEDULE -->
+        <section class="section schedule-section reveal" aria-labelledby="heading-schedule">
+          <img src="assets/floral-spray.jpg" alt="" class="decor card-sprig schedule-sprig-tr float-slow" aria-hidden="true" />
+
+          <div class="gold-card schedule-card">
+            <h2 id="heading-schedule" class="section-heading">WEDDING DAY SCHEDULE</h2>
+            <div class="timeline" id="schedule-timeline"></div>
+          </div>
+        </section>
+
+        <!-- SECTION 8: GUESTBOOK -->
+        <section class="section guestbook-section reveal" aria-labelledby="heading-guestbook">
+          <img src="assets/floral-spray.jpg" alt="" class="decor card-sprig guestbook-sprig-left float-med" aria-hidden="true" />
+
+          <h2 id="heading-guestbook" class="section-heading">GUESTBOOK</h2>
+
+          <form id="guestbook-form" class="guestbook-form" novalidate>
+            <input
+              type="text"
+              id="wish-name"
+              name="name"
+              placeholder="Enter your name*"
+              maxlength="500"
+              required
+              autocomplete="name"
+              class="gb-input"
+            />
+            <textarea
+              id="wish-message"
+              name="message"
+              placeholder="Enter your wishes*"
+              rows="4"
+              maxlength="10000"
+              required
+              class="gb-textarea"
+            ></textarea>
+
+            <div class="gb-actions">
+              <button
+                type="button"
+                id="open-suggested-wishes-btn"
+                class="gb-wand-btn"
+                title="Generate wish with AI"
+                aria-label="Open suggested wishes"
+              >
+                <span data-svg="wandIcon" aria-hidden="true"></span>
+              </button>
+
+              <button type="submit" class="gb-submit-btn">SEND WISHES</button>
+            </div>
+            <p class="gb-feedback" id="gb-feedback" aria-live="polite"></p>
+          </form>
+
+          <div class="wishes-list" id="wishes-list" aria-label="Guest wishes"></div>
+        </section>
+
+        <!-- SECTION 9: GIFT BOX -->
+        <section class="section giftbox-section reveal" aria-labelledby="heading-giftbox">
+          <h2 id="heading-giftbox" class="section-heading">GIFT BOX</h2>
+
+          <button
+            type="button"
+            class="giftbox-stage"
+            id="open-giftbox-btn"
+            aria-label="Open gift box message"
+          >
+            <div class="giftbox-orbit" id="giftbox-orbit" aria-hidden="true"></div>
+            <span class="gift-glint g1" aria-hidden="true"></span>
+            <span class="gift-glint g2" aria-hidden="true"></span>
+            <span class="gift-glint g3" aria-hidden="true"></span>
+            <span class="gift-glint g4" aria-hidden="true"></span>
+
+            <div class="giftbox-main-wrap" id="giftbox-main-wrap">
+              <img src="assets/giftbox.jpg" alt="Lavender floral wedding gift box" class="giftbox-img" />
+            </div>
+            <span class="giftbox-shadow" aria-hidden="true"></span>
+            <span class="giftbox-hint">Tap to open</span>
+          </button>
+        </section>
+
+        <!-- SECTION 10: CLOSING MESSAGE -->
+        <footer class="section closing-section reveal">
+          <p class="closing-message">Your presence would be the greatest gift we could receive!</p>
+        </footer>
+
+        <!-- SECTION 11: FOOTER BRANDING & DECORATIVE FINALE -->
+        <div class="finale-section">
+          <div class="finale-branding">
+            <button type="button" id="replay-cover-btn" class="finale-brand-link" title="View invitation cover again">
+              <span class="brand-heart" aria-hidden="true">&#9825;</span>
+              <span>sanctuary purple</span>
+            </button>
+          </div>
+
+          <div class="finale-scene" aria-hidden="true">
+            <div class="finale-ribbon" data-svg="silkRibbon"></div>
+            <img src="assets/floral-spray.jpg" alt="" class="finale-floral-left float-slow" />
+            <img src="assets/church-sanctuary.jpg" alt="" class="finale-church-right" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================
+       FLOATING MUSIC PLAYER (SPINNING CD + EQUALIZER)
+       ======================================================== -->
+  <button
+    type="button"
+    id="music-toggle-btn"
+    class="music-btn"
+    aria-label="Play music"
+    aria-pressed="false"
+    title="Toggle background music"
+  >
+    <span class="music-cd-ring" aria-hidden="true"></span>
+    <span class="music-eq" aria-hidden="true">
+      <span class="eq-bar b1"></span>
+      <span class="eq-bar b2"></span>
+      <span class="eq-bar b3"></span>
+      <span class="eq-bar b4"></span>
+    </span>
+  </button>
+
+  <!-- ========================================================
+       MODAL 1: FULLSCREEN PHOTO LIGHTBOX (ZOOM / PAN / NAV)
+       ======================================================== -->
+  <div id="lightbox-modal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Photo lightbox" hidden>
+    <div class="lightbox-topbar">
+      <span id="lightbox-counter" class="lightbox-counter">1 / 16</span>
+      <div class="lightbox-tools">
+        <button type="button" id="lb-zoom-out" class="lb-icon-btn" aria-label="Zoom out">&minus;</button>
+        <button type="button" id="lb-zoom-in" class="lb-icon-btn" aria-label="Zoom in">+</button>
+        <button type="button" id="lb-close" class="lb-icon-btn" aria-label="Close lightbox">&times;</button>
+      </div>
+    </div>
+
+    <button type="button" id="lb-prev" class="lb-nav-btn prev" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" draggable="false" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+
+    <button type="button" id="lb-next" class="lb-nav-btn next" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+
+  <!-- ========================================================
+       MODAL 2: RSVP CONFIRM ATTENDANCE
+       ======================================================== -->
+  <div id="rsvp-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="rsvp-title" hidden>
+    <div class="modal-card rsvp-card">
+      <button type="button" class="modal-close-btn" data-close-modal="rsvp-modal" aria-label="Close">&times;</button>
+      <h2 id="rsvp-title" class="modal-title">Confirm your attendance</h2>
+      <p class="modal-subtitle">
+        Your presence would be an honor. Please RSVP so we can prepare the warmest welcome for you.
+      </p>
+
+      <form id="rsvp-form" class="rsvp-form" novalidate>
+        <div class="field-group">
+          <label for="rsvp-name" class="field-label">Your name</label>
+          <input
+            type="text"
+            id="rsvp-name"
+            name="guestName"
+            placeholder="Enter your name"
+            required
+            class="modal-input"
+          />
+        </div>
+
+        <div class="field-group">
+          <p class="field-label">Will you attend?</p>
+          <div class="rsvp-radio-grid">
+            <label class="rsvp-radio-card" id="rsvp-card-yes">
+              <input type="radio" name="attending" value="yes" />
+              <span class="radio-dot" aria-hidden="true"></span>
+              <span class="radio-text">I will attend</span>
+            </label>
+            <label class="rsvp-radio-card" id="rsvp-card-no">
+              <input type="radio" name="attending" value="no" />
+              <span class="radio-dot" aria-hidden="true"></span>
+              <span class="radio-text">Sorry, I can't make it</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="rsvp-conditional" class="rsvp-conditional" hidden>
+          <div class="field-group">
+            <p class="field-label">Number of guests (including you)</p>
+            <div class="guest-stepper">
+              <button type="button" id="guest-minus" class="stepper-btn" aria-label="Decrease guests">&minus;</button>
+              <span id="guest-count" class="stepper-val" aria-live="polite">1</span>
+              <button type="button" id="guest-plus" class="stepper-btn" aria-label="Increase guests">+</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="rsvp-note" class="field-label">Message to the couple</label>
+            <textarea
+              id="rsvp-note"
+              name="note"
+              rows="3"
+              placeholder="Leave a note (optional)"
+              class="modal-textarea"
+            ></textarea>
+          </div>
+        </div>
+
+        <button type="submit" id="rsvp-submit-btn" class="modal-submit-btn" disabled>Confirm</button>
+      </form>
+
+      <div id="rsvp-success" class="rsvp-success" hidden>
+        <p class="rsvp-success-title">Thank you for your RSVP</p>
+        <p id="rsvp-success-detail" class="rsvp-success-detail"></p>
+        <button type="button" class="modal-submit-btn" data-close-modal="rsvp-modal">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       MODAL 3: SUGGESTED WISHES
+       ======================================================== -->
+  <div id="wishes-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="wishes-modal-title" hidden>
+    <div class="modal-card wishes-modal-card">
+      <button type="button" class="modal-close-btn" data-close-modal="wishes-modal" aria-label="Close">&times;</button>
+      <h2 id="wishes-modal-title" class="modal-title">Suggested wishes for you</h2>
+
+      <div class="field-group">
+        <label for="wish-rel-select" class="field-label">You are</label>
+        <select id="wish-rel-select" class="modal-select"></select>
+      </div>
+
+      <div class="chip-row" id="wish-chip-row" role="group" aria-label="Wish categories"></div>
+
+      <div class="suggested-list" id="suggested-list"></div>
+
+      <button type="button" id="show-more-wishes-btn" class="show-more-btn" hidden>
+        Show 10 more
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       MODAL 4: GIFT BOX MESSAGE
+       ======================================================== -->
+  <div id="giftbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="giftbox-modal-title" hidden>
+    <div class="giftbox-dialog">
+      <div class="giftbox-dialog-header">
+        <h2 id="giftbox-modal-title">GIFT BOX</h2>
+        <button type="button" class="giftbox-dialog-close" data-close-modal="giftbox-modal" aria-label="Close">&times;</button>
+      </div>
+      <div class="giftbox-dialog-body">
+        <p>Blessings only. Your presence is the best gift we could ask for.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="templates.js"></script>
+  <script src="theme-loader.js"></script>
+  <script src="app.bundle.js"></script>
+</body>
+</html>
+
